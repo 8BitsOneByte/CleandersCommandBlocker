@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanders_command_blocker",
+  "version": "${version}",
+  "name": "Cleanders Command Blocker",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cleanders_command_blocker/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.exmple.cleanders_command_blocker.client.Cleanders_command_blockerDataGenerator"
+    ],
+    "main": [
+      "org.exmple.cleanders_command_blocker.Cleanders_command_blocker"
+    ]
+  },
+  "mixins": [
+    "cleanders_command_blocker.mixins.json",
+    {
+      "config": "cleanders_command_blocker.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
